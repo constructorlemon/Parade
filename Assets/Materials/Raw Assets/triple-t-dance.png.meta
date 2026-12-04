@@ -1,0 +1,2108 @@
+fileFormatVersion: 2
+guid: 3ad09b090a15dc34c82fd73180c40702
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 0
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 10
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: triple-t-dance_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 15215
+        width: 165
+        height: 179
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 23c63e16386a06b4dbc18644ca944806
+      internalID: 1434640900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: triple-t-dance_1
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 15036
+        width: 165
+        height: 179
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0f6c11643a9cb3040bb5a5f8adcb157d
+      internalID: -178389055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: triple-t-dance_2
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 14857
+        width: 165
+        height: 179
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fa9d8b40c23cc514ebcf209ee69c0f3f
+      internalID: -470848777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: triple-t-dance_3
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 14678
+        width: 165
+        height: 179
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4f36ee9399d668f4ab42e30c3fc9fe1d
+      internalID: 446340340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: triple-t-dance_4
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 14499
+        width: 165
+        height: 179
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e81b3a5a7171fa14095673369b06e725
+      internalID: 1414422944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: triple-t-dance_5
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 14320
+        width: 165
+        height: 179
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5ec0e9bd77f801e48a11e26caa317ca5
+      internalID: -769309996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: triple-t-dance_6
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 14141
+        width: 165
+        height: 179
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a10f592703feb7d45aa657eb13d9186b
+      internalID: 1310090850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: triple-t-dance_7
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 13962
+        width: 165
+        height: 179
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 801ece9a874b5274ba634bbebcd38d7d
+      internalID: -345459596
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: triple-t-dance_8
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 13783
+        width: 165
+        height: 179
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2b2b29c734ca9f94eb850a6609f27ff1
+      internalID: 23474463
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: triple-t-dance_9
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 13604
+        width: 165
+        height: 179
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a9508921cf846344194caf8c6c67ab37
+      internalID: 1447670877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: triple-t-dance_10
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 13425
+        width: 165
+        height: 179
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3915ebabd59487a4ebbb95f9b09a63cf
+      internalID: -703418521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: triple-t-dance_11
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 13246
+        width: 165
+        height: 179
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 44f429ec7ba7a364ab980ada9d4a1b8a
+      internalID: 10416992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: triple-t-dance_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 13067
+        width: 165
+        height: 179
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 304c6fcf212f0ab48a9a1de54b049b17
+      internalID: -1431405199
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: triple-t-dance_13
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 12888
+        width: 165
+        height: 179
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c8b5b47f939b5bf46bbdb9273d3660e5
+      internalID: 906192312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: triple-t-dance_14
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 12709
+        width: 165
+        height: 179
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bdf97e0126a9f514196cf0242988e069
+      internalID: -997152582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: triple-t-dance_15
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 12530
+        width: 165
+        height: 179
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 70c883d25d5987344bfc9d0b1d5ecd30
+      internalID: 1657565131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: triple-t-dance_16
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 12351
+        width: 165
+        height: 179
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 949069e57b16a654b80c8df65ff08b82
+      internalID: 1011884456
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: triple-t-dance_17
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 12172
+        width: 165
+        height: 179
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ff0be78087ac2b843ae8c6d6481c9139
+      internalID: 247515960
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: triple-t-dance_18
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 11993
+        width: 165
+        height: 179
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c1d6bbed70a391e42b1b7ee34b6eec98
+      internalID: 1384223885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: triple-t-dance_19
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 11814
+        width: 165
+        height: 179
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2d5156d9e3d3ba04991d96adeba2beab
+      internalID: 479610695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: triple-t-dance_20
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 11635
+        width: 165
+        height: 179
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 66da4aaeae5803941833637b80027e2f
+      internalID: 2136680313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: triple-t-dance_21
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 11456
+        width: 165
+        height: 179
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 97818780ed04d07418200f2e456cf3fa
+      internalID: -1027961486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: triple-t-dance_22
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 11277
+        width: 165
+        height: 179
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 84c382f6811ec064f84a0f93ee5b9441
+      internalID: -665262307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: triple-t-dance_23
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 11098
+        width: 165
+        height: 179
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d65565c875c117e429d1f7a4dc8e7f79
+      internalID: -1020636023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: triple-t-dance_24
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 10919
+        width: 165
+        height: 179
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ffd2522143c17d84b95bc42d19f98c40
+      internalID: 1932005905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: triple-t-dance_25
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 10740
+        width: 165
+        height: 179
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 17ce866800d477b43b75b06df46477d5
+      internalID: -1526389139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: triple-t-dance_26
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 10561
+        width: 165
+        height: 179
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a125274ded365b649a15fa023f626159
+      internalID: 1468749122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: triple-t-dance_27
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 10382
+        width: 165
+        height: 179
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3a6f9755f4782794d8021933cf421131
+      internalID: -1546809507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: triple-t-dance_28
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 10203
+        width: 165
+        height: 179
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 94c6f9b1daa03734c9080835c20298cc
+      internalID: 1894024696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: triple-t-dance_29
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 10024
+        width: 165
+        height: 179
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ac209c273aee6c146808bc8f1a5d965f
+      internalID: -665894066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: triple-t-dance_30
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 9845
+        width: 165
+        height: 179
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2ad0e69514243ee4b9fc5f9c547a32d5
+      internalID: -990979695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: triple-t-dance_31
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 9666
+        width: 165
+        height: 179
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ec81ef295d2125d4382cc1ed299ecd8b
+      internalID: 1650087398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: triple-t-dance_32
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 9487
+        width: 165
+        height: 179
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 07e026f5b6700764d9642ef4ca8b59fc
+      internalID: 497846454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: triple-t-dance_33
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 9308
+        width: 165
+        height: 179
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6db29b0884230984b9edbafd288bd891
+      internalID: -1902197437
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: triple-t-dance_34
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 9129
+        width: 165
+        height: 179
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2750e06d6f9ddc44ba3f5a2f4638fa58
+      internalID: 598123423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: triple-t-dance_35
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 8950
+        width: 165
+        height: 179
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: caf7ac97997ce2d44994a7f4510fb3a6
+      internalID: -7240220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: triple-t-dance_36
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 8771
+        width: 165
+        height: 179
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8651cbec8e6cfdb418320e902851a4f9
+      internalID: 1324153135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: triple-t-dance_37
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 8592
+        width: 165
+        height: 179
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b23bae9faa19d344fba637fdfbf00f32
+      internalID: -872657959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: triple-t-dance_38
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 8413
+        width: 165
+        height: 179
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7872b8273bc34084abf179df8ec8f688
+      internalID: -383609822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: triple-t-dance_39
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 8234
+        width: 165
+        height: 179
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6d32bcd67e4c9bb4481af223af67222d
+      internalID: 1030910231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: triple-t-dance_40
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 8055
+        width: 165
+        height: 179
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3d64a8d67f95ad34fbd999f58c1836e6
+      internalID: -1051050693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: triple-t-dance_41
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 7876
+        width: 165
+        height: 179
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7cad3c45c827aba4ab7870f1ed7cb8ec
+      internalID: 2009439619
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: triple-t-dance_42
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 7697
+        width: 165
+        height: 179
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e49558e7c832abc40ab6ce0361337eaf
+      internalID: -1203201668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: triple-t-dance_43
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 7518
+        width: 165
+        height: 179
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ed12bfc8bd2190746ade4e018dd3baeb
+      internalID: 1899236619
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: triple-t-dance_44
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 7339
+        width: 165
+        height: 179
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f411d3bfa597f164c94766158d325ad7
+      internalID: 913142557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: triple-t-dance_45
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 7160
+        width: 165
+        height: 179
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 551bc17c9270e36459d10d97645c074f
+      internalID: -2112788625
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: triple-t-dance_46
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 6981
+        width: 165
+        height: 179
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 131425ff076d43a438e2e4e5eca1e2c5
+      internalID: 1294908908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: triple-t-dance_47
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 6802
+        width: 165
+        height: 179
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9b8ed0c4fe243064abacf6702bad7fdf
+      internalID: -585715350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: triple-t-dance_48
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 6623
+        width: 165
+        height: 179
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0d94a3381ec330f439633fa45b5021f5
+      internalID: 1567699043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: triple-t-dance_49
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 6444
+        width: 165
+        height: 179
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4be1a245411740f4a99c34102f9a84f4
+      internalID: -2140961776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: triple-t-dance_50
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 6265
+        width: 165
+        height: 179
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b0fa2494e5d7e224d8ab5da5e8e33434
+      internalID: -582910370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: triple-t-dance_51
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 6086
+        width: 165
+        height: 179
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c91ad9254fe57cb4b913e8c4b9e71a14
+      internalID: 1360117340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: triple-t-dance_52
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 5907
+        width: 165
+        height: 179
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 248d4b78a256e6648b4046efdbf7ccf1
+      internalID: 1945594837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: triple-t-dance_53
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 5728
+        width: 165
+        height: 179
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7da84c7da1eef3e45980db758e2a5db1
+      internalID: -1537217952
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: triple-t-dance_54
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 5549
+        width: 165
+        height: 179
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0484df1f11b9da446943bd8576286794
+      internalID: -1493388184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: triple-t-dance_55
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 5370
+        width: 165
+        height: 179
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7cf8dcc8e5d8fc84eb24e4fc6bc86b12
+      internalID: 1489830405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: triple-t-dance_56
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 5191
+        width: 165
+        height: 179
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f631738f95a6f674f9520c629399651c
+      internalID: -1374163344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: triple-t-dance_57
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 5012
+        width: 165
+        height: 179
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1536c997eae42ea41b1577c7955451b9
+      internalID: -410975177
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: triple-t-dance_58
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 4833
+        width: 165
+        height: 179
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4d709356f6874bb4f813e9f4fcce3871
+      internalID: 797397487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: triple-t-dance_59
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 4654
+        width: 165
+        height: 179
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3ce44857820ae0e498d8141bee3565b5
+      internalID: -1485929108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: triple-t-dance_60
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 4475
+        width: 165
+        height: 179
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 73b0b9429b8b16449b29800ef2b33b23
+      internalID: -738242824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: triple-t-dance_61
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 4296
+        width: 165
+        height: 179
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c4e2c5ac183fc684f8d63fe6c18d1fb7
+      internalID: -1657011422
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: triple-t-dance_62
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 4117
+        width: 165
+        height: 179
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5d83441ee777be34fac125b253873c02
+      internalID: -1701687575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: triple-t-dance_63
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 3938
+        width: 165
+        height: 179
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7d30104f1747f3747a52e3b481df7903
+      internalID: 1481562601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: triple-t-dance_64
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 3759
+        width: 165
+        height: 179
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ba7da6cdb07c7a24baa4ce87e5e15189
+      internalID: 1411147437
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: triple-t-dance_65
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 3580
+        width: 165
+        height: 179
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c62e9ed73ca40d14091c90ae6823a71b
+      internalID: -651368383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: triple-t-dance_66
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 3401
+        width: 165
+        height: 179
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e586fa3135d42a84f933e437e8b86269
+      internalID: -1325539400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: triple-t-dance_67
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 3222
+        width: 165
+        height: 179
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: afc119dab56a4ae4ab2b4e6b690ad36c
+      internalID: -140177867
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: triple-t-dance_68
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 3043
+        width: 165
+        height: 179
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9728dd54b26e7524aaa96d23d107a122
+      internalID: 186398449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: triple-t-dance_69
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2864
+        width: 165
+        height: 179
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 06453846253a12c40856a56c2c95be45
+      internalID: 1906265536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: triple-t-dance_70
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2685
+        width: 165
+        height: 179
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 66411a161876f2042980c1bf4a81d86c
+      internalID: -1732037351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: triple-t-dance_71
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2506
+        width: 165
+        height: 179
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f1ab782519e76ee41ac8404be80a0a60
+      internalID: -44130063
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: triple-t-dance_72
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2327
+        width: 165
+        height: 179
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fbe67126a4b0bd64fa6b904610b05e19
+      internalID: 381954691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: triple-t-dance_73
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2148
+        width: 165
+        height: 179
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 25d486378ae7de04baf30ea1db350389
+      internalID: -881881024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: triple-t-dance_74
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1969
+        width: 165
+        height: 179
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 79f089ee44528ce4da8d6e8d65ed2b57
+      internalID: -608770464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: triple-t-dance_75
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1790
+        width: 165
+        height: 179
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8c91860c49ed2e74eb78d39c711f8f85
+      internalID: -1112406627
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: triple-t-dance_76
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1611
+        width: 165
+        height: 179
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4263ed81fb4197043bedb773a70fbee4
+      internalID: -1670407466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: triple-t-dance_77
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1432
+        width: 165
+        height: 179
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4ac5b6ccf3c3a0d4289e06ccaaa4f0e8
+      internalID: -1034026589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: triple-t-dance_78
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1253
+        width: 165
+        height: 179
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 925cf622c007f8c4d8c401b4cb85a79f
+      internalID: 1484278676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: triple-t-dance_79
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1074
+        width: 165
+        height: 179
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1d680de9cc033f44ab6e60226b91ad85
+      internalID: -625925299
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: triple-t-dance_80
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 895
+        width: 165
+        height: 179
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aaa5b01cf1b6ed84fa56abc3b11f6ce1
+      internalID: 1924230437
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: triple-t-dance_81
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 716
+        width: 165
+        height: 179
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d4538286f255b114da8b15160fb1a3ca
+      internalID: 1254888631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: triple-t-dance_82
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 537
+        width: 165
+        height: 179
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 874949c5f610a594b82abeb8ecf36579
+      internalID: -993359154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: triple-t-dance_83
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 358
+        width: 165
+        height: 179
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4df73b5cd2b908b4482c83317426b3a3
+      internalID: 474804570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: triple-t-dance_84
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 179
+        width: 165
+        height: 179
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ea2c921cbced8d34a8ca0de1163ad816
+      internalID: 1545398326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: triple-t-dance_85
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 165
+        height: 179
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9f88e2d52ea1b0a49814bff708c0497f
+      internalID: -66326422
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: d751d55babb21b24abc7e775fd436f3b
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      triple-t-dance_0: 1434640900
+      triple-t-dance_1: -178389055
+      triple-t-dance_10: -703418521
+      triple-t-dance_11: 10416992
+      triple-t-dance_12: -1431405199
+      triple-t-dance_13: 906192312
+      triple-t-dance_14: -997152582
+      triple-t-dance_15: 1657565131
+      triple-t-dance_16: 1011884456
+      triple-t-dance_17: 247515960
+      triple-t-dance_18: 1384223885
+      triple-t-dance_19: 479610695
+      triple-t-dance_2: -470848777
+      triple-t-dance_20: 2136680313
+      triple-t-dance_21: -1027961486
+      triple-t-dance_22: -665262307
+      triple-t-dance_23: -1020636023
+      triple-t-dance_24: 1932005905
+      triple-t-dance_25: -1526389139
+      triple-t-dance_26: 1468749122
+      triple-t-dance_27: -1546809507
+      triple-t-dance_28: 1894024696
+      triple-t-dance_29: -665894066
+      triple-t-dance_3: 446340340
+      triple-t-dance_30: -990979695
+      triple-t-dance_31: 1650087398
+      triple-t-dance_32: 497846454
+      triple-t-dance_33: -1902197437
+      triple-t-dance_34: 598123423
+      triple-t-dance_35: -7240220
+      triple-t-dance_36: 1324153135
+      triple-t-dance_37: -872657959
+      triple-t-dance_38: -383609822
+      triple-t-dance_39: 1030910231
+      triple-t-dance_4: 1414422944
+      triple-t-dance_40: -1051050693
+      triple-t-dance_41: 2009439619
+      triple-t-dance_42: -1203201668
+      triple-t-dance_43: 1899236619
+      triple-t-dance_44: 913142557
+      triple-t-dance_45: -2112788625
+      triple-t-dance_46: 1294908908
+      triple-t-dance_47: -585715350
+      triple-t-dance_48: 1567699043
+      triple-t-dance_49: -2140961776
+      triple-t-dance_5: -769309996
+      triple-t-dance_50: -582910370
+      triple-t-dance_51: 1360117340
+      triple-t-dance_52: 1945594837
+      triple-t-dance_53: -1537217952
+      triple-t-dance_54: -1493388184
+      triple-t-dance_55: 1489830405
+      triple-t-dance_56: -1374163344
+      triple-t-dance_57: -410975177
+      triple-t-dance_58: 797397487
+      triple-t-dance_59: -1485929108
+      triple-t-dance_6: 1310090850
+      triple-t-dance_60: -738242824
+      triple-t-dance_61: -1657011422
+      triple-t-dance_62: -1701687575
+      triple-t-dance_63: 1481562601
+      triple-t-dance_64: 1411147437
+      triple-t-dance_65: -651368383
+      triple-t-dance_66: -1325539400
+      triple-t-dance_67: -140177867
+      triple-t-dance_68: 186398449
+      triple-t-dance_69: 1906265536
+      triple-t-dance_7: -345459596
+      triple-t-dance_70: -1732037351
+      triple-t-dance_71: -44130063
+      triple-t-dance_72: 381954691
+      triple-t-dance_73: -881881024
+      triple-t-dance_74: -608770464
+      triple-t-dance_75: -1112406627
+      triple-t-dance_76: -1670407466
+      triple-t-dance_77: -1034026589
+      triple-t-dance_78: 1484278676
+      triple-t-dance_79: -625925299
+      triple-t-dance_8: 23474463
+      triple-t-dance_80: 1924230437
+      triple-t-dance_81: 1254888631
+      triple-t-dance_82: -993359154
+      triple-t-dance_83: 474804570
+      triple-t-dance_84: 1545398326
+      triple-t-dance_85: -66326422
+      triple-t-dance_9: 1447670877
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
